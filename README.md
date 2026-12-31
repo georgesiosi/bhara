@@ -4,6 +4,10 @@ An open, plain-text Human-AI Governor template (`consciousstack.bhara.v1`) for p
 
 **Canonical page:** [consciousstack.com/bhara](https://consciousstack.com/bhara)
 
+## Why "Bhāra"?
+
+**Bhāra** (*भार*) is Sanskrit for *weight*, *load*, or *burden*—what you carry into every room before you say a word. AI models run on numerical weights that shape every output; humans run on lived weights—habits, scar tissue, obligations, and open loops—that steer our attention and decisions. You cannot prompt away a weights problem. `bhara.md` makes your inner weights explicit so your AI can govern them instead of scaling them.
+
 ## Files
 
 - [`bhara.md`](./bhara.md) — Blank starter governor template (`consciousstack.bhara.v1`).
@@ -21,6 +25,6 @@ If you want help auditing your tools and dialing in your `bhara.md`, book a 30-m
 
 ## License
 
-[CC BY 4.0](./LICENSE) ([Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)) — [ConsciousStack](https://consciousstack.com)
+[CC BY-NC-SA 4.0](./LICENSE) ([Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/)) — Faiabrand Pte Ltd / [ConsciousStack™](https://consciousstack.com)
 
-Anyone (humans or AI agents) may copy, adapt, and share `bhara.md` and `bhara-prompt.md` freely for any purpose, with attribution to ConsciousStack (`https://consciousstack.com/bhara`).
+Free for personal use in your own AI tools (including at work). Commercial redistribution, paid courses, consulting/advisory packages, SaaS products, or team/organizational licensing require written permission from Faiabrand Pte Ltd / ConsciousStack™ ([consciousstack.com/contact](https://consciousstack.com/contact)).
