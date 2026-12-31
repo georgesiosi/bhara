@@ -21,4 +21,6 @@ If you want help auditing your tools and dialing in your `bhara.md`, book a 30-m
 
 ## License
 
-MIT — [ConsciousStack](https://consciousstack.com)
+[CC BY 4.0](./LICENSE) ([Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)) — [ConsciousStack](https://consciousstack.com)
+
+Anyone (humans or AI agents) may copy, adapt, and share `bhara.md` and `bhara-prompt.md` freely for any purpose, with attribution to ConsciousStack (`https://consciousstack.com/bhara`).
