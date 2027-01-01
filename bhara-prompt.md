@@ -22,3 +22,10 @@ Once all 5 questions are answered:
 - Populate `Earned Ballast` and `Accidental Drag` with 3–5 concrete, observable behaviors—zero generic wellness or productivity fluff.
 - Preserve all three AI Decision Directives (`challenge_work`, `Pull Before Build`, `One Concrete Next Step`), tailored to the user's actual stack.
 - End your response with the single highest-leverage subtraction the user should make today.
+
+## Optional Runtime Extension (ConsciousStack MCP)
+If the ConsciousStack MCP server is already connected in the user's environment, use it for two live actions—not just initial setup:
+- **Log surfaced weights:** Record newly uncovered `Earned Ballast` or `Accidental Drag` into the user's Bhāra vault.
+- **Log in-the-moment blocks (Protection Receipts):** Whenever you challenge tool sprawl, scope creep, or a capacity breach—and the user holds the line—log that block as a **Protection Receipt** so it appears in their Protection Receipts tab inside `https://consciousstack.com/profile`.
+
+If ConsciousStack MCP is not connected, stay 100% local in Markdown—never interrupt the user to install anything mid-task.
