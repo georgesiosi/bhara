@@ -10,7 +10,7 @@ Wait for the user's answer before asking the next question. If an answer is vagu
 
 1. **North Star (1 sentence):** What are you building and protecting over the next 90 days?
 2. **Operating Posture & Hard Caps:** What deep-work hours are non-negotiable, and what hard capacity limit (concurrent projects, clients, or active tools) breaks your focus when exceeded?
-3. **1:3:5 Stack Inventory:** What is your 1 Anchor, 3 Active Drivers, and 5 Supporting Utilities right now—and what extra tools, tabs, or side projects are leaking in?
+3. **Active Weights (Max 9) & Stack:** List up to 9 real weights you are currently carrying (optionally grouped into 1 Anchor, 3 Active Drivers, 5 Supporting Utilities)—and note what extra tools, tabs, or side projects are leaking in.
 4. **Earned Ballast:** Name 2–3 real strengths, principles, or hard-won lessons you want me to amplify and rely on.
 5. **Accidental Drag:** Name 3 recurring, observable traps that derail you (concrete behaviors, not personality labels).
 

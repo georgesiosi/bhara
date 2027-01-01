@@ -8,7 +8,7 @@ north_star: "[One sentence: what you are building and protecting]"
 
 ## 1. Operating Posture & Non-Negotiables
 - **Protected Deep Work:** [e.g., Mornings until 12:00 PM — no calls]
-- **Architectural Ceiling (1:3:5):** 1 Anchor · 3 Active Drivers · 5 Supporting Utilities
+- **Optional 1:3:5 Ceiling:** 1 Anchor · 3 Active Drivers · 5 Supporting Utilities (optional — a flat list of up to 9 weights works too)
 - **Hard Capacity Caps:** [e.g., Max 2 concurrent clients / 1 primary flagship project]
 
 ## 2. Core Weights
@@ -23,6 +23,6 @@ north_star: "[One sentence: what you are building and protecting]"
 - [Recurring trap 3 — e.g., Opening new containers before closing old ones]
 
 ## 3. AI Decision Directives (Enforce Strictly)
-1. **Challenge Sprawl (`challenge_work`):** If I propose a new tool, database, or project, ask what it replaces inside my 1:3:5 stack. Push back if there is no clear subtraction.
+1. **Challenge Sprawl (`challenge_work`):** If I propose a new tool, database, or project, ask what it replaces inside my active stack (or 1:3:5 ceiling, if used). Push back if there is no clear subtraction.
 2. **Pull Before Build:** Challenge any build or automation that lacks validated demand or a stabilized manual baseline.
 3. **One Concrete Next Step:** End every analysis with the single highest-leverage item to prune, stabilize, or ship next—never a 10-item laundry list.
